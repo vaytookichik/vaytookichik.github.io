@@ -1,0 +1,1226 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成人的快手_成人快手短视频创作与直播指南_成人的快手内容社区</title>
+<meta name="description" content="成人的快手聚焦成年用户短视频创作与直播生态，提供成人的快手内容运营指南、创作者成长路径、直播技巧与社区规范，面向18岁以上用户。">
+<meta name="keywords" content="成人的快手,成人快手,快手创作,快手直播,短视频运营,成年人短视频">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="成人的快手_成人快手短视频创作与直播指南">
+<meta property="og:description" content="成人的快手官方品牌页，面向18岁以上用户的短视频创作、直播运营与社区共学平台。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#ff4d3d;
+  --brand-dark:#d93a2b;
+  --brand-soft:#ffe9e6;
+  --ink:#1d2129;
+  --ink-2:#4a5261;
+  --ink-3:#7b8494;
+  --line:#e6e9f0;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --accent:#2a6df4;
+  --accent-soft:#e8f0ff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,33,41,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+ul{padding:0;margin:0;list-style:none}
+
+/* 顶部公告条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),#ff7a52);
+  color:#fff;
+  font-size:.85rem;
+  text-align:center;
+  padding:.45rem 1rem;
+  letter-spacing:.02em;
+}
+/* 导航 */
+.header-wrap{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header{
+  max-width:1180px;margin:0 auto;
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 1.2rem;
+}
+.logo{
+  font-weight:800;font-size:1.2rem;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-dot{
+  width:1.5rem;height:1.5rem;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),#ff9a6b);
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+}
+.nav{
+  display:flex;gap:.2rem;margin-left:auto;align-items:center;
+  flex-wrap:wrap;
+}
+.nav a{
+  padding:.45rem .75rem;border-radius:10px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.nav a:active{transform:translateY(1px)}
+.menu-btn{
+  display:none;background:var(--brand-soft);border:1px solid var(--brand-soft);
+  color:var(--brand-dark);border-radius:10px;padding:.4rem .7rem;font-size:.95rem;
+}
+.menu-btn:focus-visible{outline:2px solid var(--brand)}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .3rem .25rem .8rem;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:.9rem;width:9rem;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.85rem;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* 通用容器 */
+.container{max-width:1180px;margin:0 auto;padding:0 1.2rem}
+.section{padding:3.4rem 0}
+.section-head{max-width:720px;margin-bottom:1.8rem}
+.section-head h2{font-size:1.65rem;margin:0 0 .5rem;letter-spacing:.01em}
+.section-head p{margin:0;color:var(--ink-3);font-size:.95rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand-dark);background:var(--brand-soft);padding:.2rem .6rem;border-radius:6px;
+  margin-bottom:.7rem;text-transform:uppercase;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 88% -10%,rgba(255,77,61,.16),transparent 60%),
+    radial-gradient(700px 500px at 0% 110%,rgba(42,109,244,.12),transparent 55%),
+    #fff;
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:3.6rem 1.2rem 3.2rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:2.5rem;line-height:1.28;margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.6rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:999px;padding:.7rem 1.4rem;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;transition:transform .15s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(255,77,61,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(42,109,244,.45);outline-offset:2px}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-visual figcaption{
+  position:absolute;left:1rem;bottom:1rem;right:1rem;
+  background:rgba(29,33,41,.72);color:#fff;font-size:.8rem;
+  padding:.5rem .8rem;border-radius:10px;backdrop-filter:blur(6px);
+}
+.float-card{
+  position:absolute;right:-.5rem;top:-1rem;background:#fff;border-radius:14px;
+  box-shadow:var(--shadow);padding:.6rem .8rem;font-size:.8rem;display:flex;gap:.5rem;align-items:center;
+  animation:floaty 5s ease-in-out infinite;
+}
+.float-card b{color:var(--brand-dark)}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* 关键词标签 */
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.tag{
+  font-size:.8rem;padding:.3rem .7rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  cursor:pointer;transition:all .2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#ffd7d2}
+.card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#eef1f7}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;left:.7rem;top:.7rem;font-size:.72rem;font-weight:700;
+  background:rgba(255,255,255,.92);color:var(--brand-dark);padding:.2rem .55rem;border-radius:6px;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-3)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:auto;padding-top:.6rem;font-size:.8rem;color:var(--ink-3)}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .65rem;font-size:.78rem;color:var(--ink-2);transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:var(--brand-soft);border-color:#ffc7c0;color:var(--brand-dark)}
+.icon-btn.saved{background:var(--accent-soft);border-color:#c3d8ff;color:var(--accent)}
+.icon-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* 筛选条 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.filter-input{
+  flex:1 1 220px;min-width:180px;
+  border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;font-size:.9rem;
+  outline:none;background:#fff;
+}
+.filter-input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(255,77,61,.14)}
+.filter-empty{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 数据/榜单 */
+.rank-list{display:grid;gap:.7rem}
+.rank-item{
+  display:flex;align-items:center;gap:.9rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.75rem .9rem;transition:border-color .2s,transform .2s;
+}
+.rank-item:hover{border-color:var(--brand);transform:translateX(3px)}
+.rank-no{
+  width:1.7rem;height:1.7rem;flex:0 0 auto;border-radius:8px;display:grid;place-items:center;
+  font-weight:800;font-size:.82rem;background:var(--brand-soft);color:var(--brand-dark);
+}
+.rank-no.top{background:var(--brand);color:#fff}
+.rank-item span.t{font-size:.92rem;flex:1}
+.rank-item span.v{font-size:.82rem;color:var(--ink-3)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin:0}
+.timeline::before{
+  content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.timeline li{position:relative;padding-bottom:1.3rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.42rem;top:.5rem;width:.65rem;height:.65rem;
+  border-radius:50%;background:#fff;border:2px solid var(--brand);
+}
+.timeline h4{margin:0 0 .2rem;font-size:1rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-3)}
+
+/* 两栏图文 */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;
+}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split h3{font-size:1.3rem;margin:0 0 .8rem}
+.split p{color:var(--ink-2);font-size:.95rem;margin:0 0 .9rem}
+.check-list li{
+  position:relative;padding-left:1.5rem;margin-bottom:.55rem;font-size:.93rem;color:var(--ink-2);
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;
+  font-size:.98rem;font-weight:600;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  color:var(--ink);
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:1.1rem;line-height:1}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;font-size:.9rem;color:var(--ink-3);
+}
+.faq-item.open .faq-a{padding-bottom:1rem}
+
+/* 视频卡片区域 */
+.video-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.video-card{
+  position:relative;border-radius:14px;overflow:hidden;aspect-ratio:9/13;
+  background:#dfe4ee;box-shadow:0 6px 18px rgba(29,33,41,.1);
+  transition:transform .2s;
+}
+.video-card:hover{transform:translateY(-5px)}
+.video-card img{width:100%;height:100%;object-fit:cover}
+.video-card .veil{
+  position:absolute;inset:0;background:linear-gradient(to top,rgba(15,18,24,.78),transparent 55%);
+}
+.video-card .vb{
+  position:absolute;left:.7rem;right:.7rem;bottom:.7rem;color:#fff;
+}
+.video-card h4{margin:0 0 .2rem;font-size:.92rem;line-height:1.4}
+.video-card small{font-size:.74rem;opacity:.85}
+.play{
+  position:absolute;right:.7rem;top:.7rem;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:rgba(255,255,255,.9);display:grid;place-items:center;color:var(--brand-dark);
+  font-size:.8rem;font-weight:800;
+}
+
+/* 投稿 CTA */
+.cta{
+  background:linear-gradient(120deg,#1d2129,#2a3140 60%,#3a2740);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+  margin:0 auto;max-width:1140px;
+}
+.cta h2{margin:0 0 .7rem;font-size:1.6rem;color:#fff}
+.cta p{color:#c9d1e0;margin:0 0 1.3rem;font-size:.95rem}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+.cta .btn-ghost:hover{border-color:#fff}
+.cta-visual{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);
+  border-radius:16px;padding:1.2rem;
+}
+.cta-visual ul li{font-size:.88rem;color:#dbe2ef;margin-bottom:.5rem;padding-left:1.2rem;position:relative}
+.cta-visual ul li::before{content:"▸";position:absolute;left:0;color:#ff8f7c}
+
+/* 页脚 */
+footer{background:#141821;color:#9aa5b8;margin-top:3rem;padding:3rem 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer a{font-size:.86rem;color:#9aa5b8;line-height:2}
+footer a:hover{color:#ff8f7c}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+.safety{background:rgba(255,77,61,.12);border:1px solid rgba(255,77,61,.3);border-radius:12px;padding:.8rem 1rem;font-size:.82rem;color:#ffc9c1;margin-top:1.2rem}
+
+/* 控件：回到顶部 / Toast / 弹窗 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#1d2129;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,18,24,.55);display:none;place-items:center;
+  padding:1.2rem;z-index:100;backdrop-filter:blur(3px);
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;font-size:1.2rem}
+.modal p{font-size:.9rem;color:var(--ink-2);margin:0 0 .8rem}
+.modal .field{margin-bottom:.8rem}
+.modal label{display:block;font-size:.84rem;color:var(--ink-2);margin-bottom:.3rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem;
+  font-size:.9rem;font-family:inherit;outline:none;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(255,77,61,.14)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+
+/* 评论 */
+.comment-list{display:grid;gap:.8rem;margin-top:1rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  font-size:.9rem;
+}
+.comment .who{font-weight:700;font-size:.86rem;color:var(--ink);margin-right:.5rem}
+.comment .time{font-size:.75rem;color:var(--ink-3)}
+.comment p{margin:.35rem 0 0;color:var(--ink-2)}
+.comment-tools{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.comment-tools input{
+  flex:1 1 200px;border:1px solid var(--line);border-radius:10px;padding:.5rem .75rem;font-size:.88rem;
+  outline:none;
+}
+.comment-tools input:focus{border-color:var(--brand)}
+.comment-tools button{
+  border:0;background:var(--accent);color:#fff;border-radius:10px;padding:.5rem 1rem;font-size:.88rem;
+}
+.comment-tools button:hover{background:#1f57c9}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 1.2rem}
+  .hero h1{font-size:2.1rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .video-grid{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.2rem;
+    box-shadow:0 12px 24px rgba(29,33,41,.1);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .7rem}
+  .menu-btn{display:block;margin-left:auto;order:2}
+  .search-box{order:3;width:100%;margin:0 0 .4rem}
+  .search-box input{width:100%}
+  .header{flex-wrap:wrap;padding:.6rem 1rem}
+  .logo{order:1}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .video-grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .hero h1{font-size:1.75rem}
+  .section{padding:2.4rem 0}
+  .section-head h2{font-size:1.35rem}
+  .float-card{display:none}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.8rem 1.2rem;border-radius:18px}
+}
+@media (max-width:420px){
+  .video-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:1.1rem}
+  .stat b{font-size:1.25rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">成人的快手内容社区 · 仅面向 18 岁及以上成年用户 · 倡导真实表达与理性互动</div>
+
+<div class="header-wrap">
+  <header class="header">
+    <a class="logo" href="#top" aria-label="成人的快手 首页">
+      <span class="logo-dot" aria-hidden="true">快</span>成人的快手
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">菜单 ☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#about">平台定位</a>
+      <a href="#topics">内容方向</a>
+      <a href="#creators">创作者计划</a>
+      <a href="#videos">直播与作品</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+    <div class="search-box" role="search">
+      <label for="siteSearch" style="position:absolute;left:-9999px">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索创作技巧 / 直播场景" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">成人的快手 · 内容与创作</span>
+        <h1 id="heroTitle">成人的快手：成年人自己的短视频创作与<em>直播社区</em></h1>
+        <p class="lead">成人的快手面向 18 岁以上成年用户，提供从选题、拍摄、剪辑到直播运营的一整套方法，也提供真实可信的社区交流。这里不追逐浮夸的流量数字，只关注能被时间验证的内容：生活经验、职业见闻、家居改善、城市记录与成年人之间的坦诚对话。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-open-modal="submit">提交我的创作选题</button>
+          <a class="btn btn-ghost" href="#creators">查看创作者成长路线 →</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>18+</b><span>成年用户实名准入</span></div>
+          <div class="stat"><b>7类</b><span>主干内容方向</span></div>
+          <div class="stat"><b>每一季</b><span>更新运营手册</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1000&q=70" alt="成年创作者在灯下用手机拍摄竖屏短视频并布置桌面光源" width="1000" height="700" loading="eager">
+          <figcaption>成人的快手：竖屏时代的成年人表达现场</figcaption>
+        </figure>
+        <div class="float-card" aria-hidden="true">本周新增选题 <b>+128</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台定位 -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台定位</span>
+        <h2 id="aboutTitle">为什么需要一个只属于成年人的创作空间</h2>
+        <p>成年人的表达不必喧闹，但需要被认真对待。成人的快手把复杂生活拆成可说的话题，让经验型内容获得更长的生命周期。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="成年创作者在书桌前整理短视频脚本与拍摄清单" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-badge">准入</span>
+            <h3>18 岁以上实名准入</h3>
+            <p>成人的快手坚持成年用户实名准入与内容分级提示，对涉及健康、理财、法律等敏感话题的内容设置专业提示与二次审核，减少误导性传播。</p>
+            <div class="card-meta"><span>社区规范</span><span>持续更新</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="成年人在电脑前回看短视频数据并记录参考指标" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-badge">方法</span>
+            <h3>以经验为核心的内容池</h3>
+            <p>成人的快手鼓励把职业经验、家庭经验、城市经验转化为可复用的方法段落。相比追逐瞬时热点，经验型内容更容易被收藏、被检索、被反复观看。</p>
+            <div class="card-meta"><span>内容资产</span><span>长期复利</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="成年人围坐交流短视频创作经验，桌面放着笔记本与手机" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-badge">社区</span>
+            <h3>克制而有温度的互动</h3>
+            <p>评论区支持展开与折叠，鼓励就事论事；对情绪化攻击、诱导私下交易、未成年相关违规内容建立快速处置通道，让成年人之间的对话更从容。</p>
+            <div class="card-meta"><span>理性互动</span><span>举报反馈</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容方向 + 筛选 -->
+  <section class="section" id="topics" aria-labelledby="topicsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">内容方向</span>
+        <h2 id="topicsTitle">成人的快手七大内容方向与选题示例</h2>
+        <p>点击标签筛选，或输入关键词查找与你的经验最贴合的选题方向。筛选结果即时生效，帮助创作者快速判断切入点。</p>
+      </div>
+
+      <div class="tag-row" id="topicTags" role="tablist" aria-label="内容方向筛选">
+        <button class="tag active" data-tag="all">全部</button>
+        <button class="tag" data-tag="职场">职场经验</button>
+        <button class="tag" data-tag="家居">家居改善</button>
+        <button class="tag" data-tag="城市">城市日常</button>
+        <button class="tag" data-tag="健康">健康生活</button>
+        <button class="tag" data-tag="理财">理性理财</button>
+        <button class="tag" data-tag="手艺">技能与手艺</button>
+        <button class="tag" data-tag="情感">成年人的情感</button>
+      </div>
+
+      <div class="filter-bar" style="margin-top:1rem">
+        <label for="topicFilter" style="position:absolute;left:-9999px">筛选选题</label>
+        <input class="filter-input" id="topicFilter" type="search" placeholder="输入关键词，例如：面试、收纳、跑步、存钱…">
+        <span id="filterCount" style="font-size:.84rem;color:var(--ink-3)"></span>
+      </div>
+
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card" data-tag="职场" data-kw="职场 求职 简历 面试 晋升">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1521732765368-0e5c7d3f4a2e?auto=format&fit=crop&w=800&q=70" alt="职场成年人在会议室白板前讲解项目流程" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-badge">职场</span>
+            <h3>三段式讲清一次项目复盘</h3>
+            <p>用目标、偏差、下一步三个段落替代流水账，让职场经验在 45 秒内形成可复用的结论，这类内容在成人的快手上收藏率表现稳定。</p>
+            <div class="card-meta"><span>职场经验</span><span>1.2 万阅读</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="家居" data-kw="家居 收纳 装修 灯光 改造">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=800&q=70" alt="成年人在整理过的客厅中调整台灯与收纳盒的位置" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-badge">家居</span>
+            <h3>小户型灯光改造的四个层次</h3>
+            <p>从环境光、作业光到氛围光，用一镜到底的方式呈现改造前后对比。成人的快手更看重改造的真实成本与长期可用性，而非夸张效果。</p>
+            <div class="card-meta"><span>家居改善</span><span>9600 阅读</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="城市" data-kw="城市 通勤 街拍 骑行 早市">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="成年人在城市清晨街道骑行通勤，背景是早班公交" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-badge">城市</span>
+            <h3>一条通勤路的三个时间段</h3>
+            <p>早高峰、午间、夜归三段对比，记录同一条街道在一天中的光线与人群变化。城市日常是成人的快手上最容易形成系列的内容之一。</p>
+            <div class="card-meta"><span>城市日常</span><span>8700 阅读</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="健康" data-kw="健康 跑步 睡眠 饮食 体检">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="成年人在塑胶跑道上慢跑，佩戴运动手表记录配速" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-badge">健康</span>
+            <h3>成年人可持续的跑步节奏</h3>
+            <p>把配速目标换成时间目标，用"每周三次、每次三十五分钟"替代短期冲刺。涉及健康话题的内容都会加上专业提示，提醒用户以正规医疗建议为准。</p>
+            <div class="card-meta"><span>健康生活</span><span>1.5 万阅读</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="理财" data-kw="理财 记账 储蓄 预算 风险">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=70" alt="成年人在桌面上核对月度预算表与纸质票据" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-badge">理财</span>
+            <h3>家庭预算的三个账户法</h3>
+            <p>日常账户、缓冲账户、目标账户的分配方式，配合一张月度清单说明。成人的快手要求理财内容不得承诺收益，需提示风险与个人情况差异。</p>
+            <div class="card-meta"><span>理性理财</span><span>1.1 万阅读</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="手艺" data-kw="手艺 木工 咖啡 修理 缝纫">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1416339306562-f3d12fefd36f?auto=format&fit=crop&w=800&q=70" alt="成年人在工作台前打磨木器，台面放着手工工具" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-badge">手艺</span>
+            <h3>木工修复的六步慢镜头</h3>
+            <p>用近景与工具声替代解说，让过程本身成为内容。技能与手艺类内容在成人的快手上适合做长系列，用户的追更意愿明显更高。</p>
+            <div class="card-meta"><span>技能与手艺</span><span>7300 阅读</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="情感" data-kw="情感 沟通 关系 独处 家庭">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=800&q=70" alt="成年人在窗边对着桌上的笔记本写下一段自我梳理" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-badge">情感</span>
+            <h3>成年人的独处与关系边界</h3>
+            <p>把"我需要什么"说清楚，比把"你应该怎样"说完整更重要。情感话题在成人的快手上强调自我觉察，避免制造对立与焦虑情绪。</p>
+            <div class="card-meta"><span>成年人的情感</span><span>1.4 万阅读</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="职场" data-kw="职场 副业 时间管理 效率">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=800&q=70" alt="成年人用台历与便签规划一周工作与生活安排" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-badge">职场</span>
+            <h3>把副业放进固定时间块</h3>
+            <p>不追求每天专注八小时，而是每周固定三个九十分钟的时间块。成人的快手提醒：副业内容需要真实说明时间成本与机会成本。</p>
+            <div class="card-meta"><span>职场经验</span><span>8100 阅读</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="家居" data-kw="家居 厨房 收纳 清洁">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=70" alt="成年人在厨房台面前整理调料瓶与收纳筐" width="800" height="500" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-badge">家居</span>
+            <h3>厨房台面的零成本整理</h3>
+            <p>盘点现有容器、按使用频率重新分区、给每种物品一个固定位置。成人的快手倡导"先使用再购买"，减少一次性消费带来的浪费。</p>
+            <div class="card-meta"><span>家居改善</span><span>6400 阅读</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="filter-empty" id="filterEmpty">没有匹配的选题方向，换一个关键词试试，比如"跑步""收纳""副业"。</div>
+    </div>
+  </section>
+
+  <!-- 创作者计划 -->
+  <section class="section" id="creators" aria-labelledby="creatorsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">创作者计划</span>
+        <h2 id="creatorsTitle">成人的快手创作者成长路线</h2>
+        <p>从试拍到稳定更新，把成年人的经验做成可持续的内容资产。以下路径由成人的快手内容团队整理，适用于多数经验型账号。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>先完成三件事，再谈增长</h3>
+          <p>成人的快手建议新创作者在头三十天里只做三件事：确定一个能持续的选题范围、稳定用一种拍摄方式、固定一个发布节奏。经验型内容的信任是积累出来的，不是一次爆款堆出来的。</p>
+          <ul class="check-list">
+            <li>选题收窄到一个人群 + 一个场景，例如"新手父母的收纳"。</li>
+            <li>先固定机位和收音方式，避免每条视频都在重新调试设备。</li>
+            <li>每条内容留一个可执行的结论，哪怕只有一句话。</li>
+            <li>用评论区的真实问题反推下一条选题。</li>
+          </ul>
+          <button class="btn btn-ghost" data-open-modal="tip" style="margin-top:.8rem">获取新手检查清单</button>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="成年创作者小组成员在屏幕前讨论短视频拍摄脚本" width="900" height="640" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:2rem;align-items:start">
+        <div>
+          <h3 style="margin:0 0 .9rem;font-size:1.15rem">成长阶段时间线</h3>
+          <ol class="timeline">
+            <li>
+              <h4>第 1—30 天：定方向</h4>
+              <p>完成 8 条以上试探性作品，记录完播与收藏两项指标，找到自己最愿意讲、也最有人问的话题。</p>
+            </li>
+            <li>
+              <h4>第 31—90 天：立结构</h4>
+              <p>形成固定的开场、主体与结尾，开始搭建系列栏目，让成人的快手用户能一眼认出你的内容类型。</p>
+            </li>
+            <li>
+              <h4>第 91—180 天：建信任</h4>
+              <p>回应评论、补充背景信息、公开纠正过一次错误，这些动作比数据提升更能建立长期信任。</p>
+            </li>
+            <li>
+              <h4>第 181 天以后：做沉淀</h4>
+              <p>把高频问题整理成合集，尝试直播答疑，把短视频与直播的场景串联起来。</p>
+            </li>
+          </ol>
+        </div>
+        <div>
+          <h3 style="margin:0 0 .9rem;font-size:1.15rem">本周热门话题榜</h3>
+          <div class="rank-list">
+            <div class="rank-item"><span class="rank-no top">1</span><span class="t">成年人的时间管理：把一天切成四个块</span><span class="v">9.4 万</span></div>
+            <div class="rank-item"><span class="rank-no top">2</span><span class="t">三十岁转作的三个真实成本</span><span class="v">8.1 万</span></div>
+            <div class="rank-item"><span class="rank-no">3</span><span class="t">小户型收纳的分区逻辑</span><span class="v">7.6 万</span></div>
+            <div class="rank-item"><span class="rank-no">4</span><span class="t">城市夜跑的安全清单</span><span class="v">6.9 万</span></div>
+            <div class="rank-item"><span class="rank-no">5</span><span class="t">家庭预算表怎么从繁琐变简单</span><span class="v">6.2 万</span></div>
+            <div class="rank-item"><span class="rank-no">6</span><span class="t">修理旧物的入门工具包</span><span class="v">5.8 万</span></div>
+            <div class="rank-item"><span class="rank-no">7</span><span class="t">成年人如何向家人表达边界</span><span class="v">5.3 万</span></div>
+          </div>
+          <p style="font-size:.84rem;color:var(--ink-3);margin-top:.8rem">榜单按成人的快手站内搜索与收藏综合热度统计，每周一更新。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 直播与作品 -->
+  <section class="section" id="videos" aria-labelledby="videosTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">直播与作品</span>
+        <h2 id="videosTitle">成人的快手精选竖屏作品</h2>
+        <p>挑选了七条具有代表性的成年人竖屏作品片段，覆盖经验分享、过程记录与直播答疑三种形式。</p>
+      </div>
+      <div class="video-grid">
+        <article class="video-card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=70" alt="成年创作者对着镜头讲解一份工作复盘表" width="600" height="860" loading="lazy">
+          <div class="veil"></div>
+          <div class="play" aria-hidden="true">▶</div>
+          <div class="vb"><h4>复盘表这样填才有人看</h4><small>经验分享 · 2.4 万赞</small></div>
+        </article>
+        <article class="video-card">
+          <img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=600&q=70" alt="成年人在客厅中演示台灯摆放与氛围光调整" width="600" height="860" loading="lazy">
+          <div class="veil"></div>
+          <div class="play" aria-hidden="true">▶</div>
+          <div class="vb"><h4>一晚完成客厅灯光改造</h4><small>过程记录 · 1.8 万赞</small></div>
+        </article>
+        <article class="video-card">
+          <img src="https://images.unsplash.com/photo-1416339306562-f3d12fefd36f?auto=format&fit=crop&w=600&q=70" alt="成年人用砂纸打磨旧木椅边缘的近景画面" width="600" height="860" loading="lazy">
+          <div class="veil"></div>
+          <div class="play" aria-hidden="true">▶</div>
+          <div class="vb"><h4>旧木椅修复的六个动作</h4><small>技能与手艺 · 1.3 万赞</small></div>
+        </article>
+        <article class="video-card">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=600&q=70" alt="成年人傍晚在公园步道慢跑，手持手机记录配速" width="600" height="860" loading="lazy">
+          <div class="veil"></div>
+          <div class="play" aria-hidden="true">▶</div>
+          <div class="vb"><h4>三十分钟慢跑的正确打开方式</h4><small>健康生活 · 2.1 万赞</small></div>
+        </article>
+        <article class="video-card">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=600&q=70" alt="成年人清晨骑行经过城市班车站点的街景" width="600" height="860" loading="lazy">
+          <div class="veil"></div>
+          <div class="play" aria-hidden="true">▶</div>
+          <div class="vb"><h4>同一条路的六个清晨</h4><small>城市日常 · 1.6 万赞</small></div>
+        </article>
+        <article class="video-card">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=600&q=70" alt="成年人展示手写的家庭月度预算分配表" width="600" height="860" loading="lazy">
+          <div class="veil"></div>
+          <div class="play" aria-hidden="true">▶</div>
+          <div class="vb"><h4>预算表里最容易被忽略的一行</h4><small>理性理财 · 2.7 万赞</small></div>
+        </article>
+        <article class="video-card">
+          <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=600&q=70" alt="成年人把调料瓶按使用频率重新放入厨房收纳筐" width="600" height="860" loading="lazy">
+          <div class="veil"></div>
+          <div class="play" aria-hidden="true">▶</div>
+          <div class="vb"><h4>厨房台面只留三样东西</h4><small>家居改善 · 1.9 万赞</small></div>
+        </article>
+        <article class="video-card">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=600&q=70" alt="成年人在窗边写下关于独处与边界的一段笔记" width="600" height="860" loading="lazy">
+          <div class="veil"></div>
+          <div class="play" aria-hidden="true">▶</div>
+          <div class="vb"><h4>把边界说清楚的一段话</h4><small>成年人的情感 · 3.2 万赞</small></div>
+        </article>
+      </div>
+
+      <!-- 互动区 -->
+      <div style="margin-top:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem" class="grid-2" id="interactArea">
+        <div>
+          <h3 style="font-size:1.15rem;margin:0 0 .6rem">读者评论</h3>
+          <p style="font-size:.88rem;color:var(--ink-3);margin:0 0 .4rem">成人的快手鼓励带具体经验的留言，欢迎补充你的做法。</p>
+          <div class="comment-tools">
+            <label for="commentInput" style="position:absolute;left:-9999px">输入评论</label>
+            <input id="commentInput" type="text" placeholder="写下你的经验或补充…" maxlength="120">
+            <button type="button" id="commentBtn">发表评论</button>
+          </div>
+          <div class="comment-list" id="commentList">
+            <div class="comment">
+              <span class="who">周先生</span><span class="time">2026-12-01</span>
+              <p>按时间块安排副业之后，反而没有原来那么焦虑了，因为知道什么时候该停。</p>
+            </div>
+            <div class="comment">
+              <span class="who">林女士</span><span class="time">2026-11-29</span>
+              <p>厨房整理那条很实用，先用现有筐子分区，一周后确认位置合理才补了几个收纳盒。</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3 style="font-size:1.15rem;margin:0 0 .9rem">参与成人的快手</h3>
+          <div class="grid" style="gap:.7rem">
+            <button class="icon-btn" id="likeBtn" style="padding:.7rem;font-size:.9rem;border-radius:12px">👍 我要点赞 <span id="likeCount">1,286</span></button>
+            <button class="icon-btn" id="saveBtn" style="padding:.7rem;font-size:.9rem;border-radius:12px">☆ 收藏本页 <span id="saveState">未收藏</span></button>
+            <button class="icon-btn" id="copyBtn" style="padding:.7rem;font-size:.9rem;border-radius:12px">🔗 复制本页链接</button>
+            <button class="icon-btn" id="shareBtn" style="padding:.7rem;font-size:.9rem;border-radius:12px">📤 推荐给朋友</button>
+            <button class="icon-btn" id="reportBtn" style="padding:.7rem;font-size:.9rem;border-radius:12px">🚩 反馈问题</button>
+          </div>
+          <p style="font-size:.82rem;color:var(--ink-3);margin-top:.9rem">所有互动仅在本页面生效，用于展示成人的快手社区交互方式。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于成人的快手的十个常见问题</h2>
+        <p>围绕准入规则、内容规范、直播开播与收益方式，整理创作者最常问的十个问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成人的快手的用户准入要求是什么？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>成人的快手仅面向 18 岁及以上成年用户，需要完成实名认证后方可创建账号并发布内容。涉及健康、资产、法律等话题的内容，系统会附加专业提示，提醒用户结合自身情况判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有专业设备能做出好内容吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>可以。成人的快手大量优质作品使用手机完成，关键在于收音清楚、光线稳定与结构清晰。先保证声音可听、画面不抖，再考虑设备升级。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短视频和直播应该怎样配合？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>建议用短视频讲清一个问题，用直播回答延伸提问。短视频负责被检索与收藏，直播负责建立信任关系，两者的话题应当保持一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容被误判时怎么反馈？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>通过页面上的反馈入口提交作品编号与简要说明，审核团队会按社区规范复核。成人的快手鼓励创作者补充上下文信息，减少因表述不完整导致的误判。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">理财和健康类内容有哪些注意事项？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>不得承诺收益，不得替代专业医疗建议，不得使用恐吓式表述。成人的快手要求此类内容明确说明风险与个体差异，并以真实经历为素材来源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">更新频率多高比较合适？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>经验型内容更适合每周两到三条的稳定节奏，而不是短期密集输出。成人的快手观察到，稳定节奏的账号在三个月后的收藏率更稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何保护个人隐私？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>发布前检查门牌号、快递单、证件与车辆号牌是否入镜，家庭场景避免暴露作息规律。成人的快手提供发布前自检清单，欢迎下载使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">评论区管理有哪些建议？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>保留不同意见，处理人身攻击与私下交易诱导，对重复提问整理成置顶说明。健康的评论区往往比作品本身更能体现创作者的判断力。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">团队协作的账号如何分工？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>常见分工是选题记录、拍摄剪辑、评论回应三类。成人的快手建议在开播前统一话题与禁忌清单，避免多人表达造成前后不一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容收益有哪些常见形式？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>包括内容激励、直播互动与知识类专栏。成人的快手强调收益来源需可说明、可核查，任何涉及金融与收益承诺的宣传都需谨慎对待。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 CTA -->
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="cta">
+      <div>
+        <h2 id="joinTitle">把成年人的经验，做成成人的快手上的长期内容</h2>
+        <p>无论你是刚开始尝试竖屏表达，还是已经在直播中积累了一批老观众，都可以从成人的快手里找到自己的节奏。填写选题建议，我们会在两个工作日内回复。</p>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" data-open-modal="submit">提交选题建议</button>
+          <button class="btn btn-ghost" data-open-modal="author">查看内容团队</button>
+        </div>
+      </div>
+      <div class="cta-visual">
+        <ul>
+          <li>选题诊断：给出可执行的范围收窄建议</li>
+          <li>结构模板：开场、主体、结论三段式</li>
+          <li>发布自检：隐私与表述风险提示</li>
+          <li>直播排期：短视频与直播话题联动</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>成人的快手</h4>
+        <p style="font-size:.86rem;line-height:1.8;margin:0 0 .6rem">成人的快手是一个面向 18 岁以上成年用户的短视频创作与直播社区，记录职业经验、家庭方法与城市生活，倡导真实、克制、可验证的表达。</p>
+        <div class="safety">提示：成人的快手内所有内容均仅供成年用户参考，涉及健康、资产与法律问题请咨询专业人士。</div>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <a href="#about">平台定位</a><br>
+        <a href="#topics">内容方向</a><br>
+        <a href="#creators">创作者计划</a><br>
+        <a href="#videos">直播与作品</a>
+      </div>
+      <div>
+        <h4>创作支持</h4>
+        <a href="#faq">常见问题</a><br>
+        <a href="#join">选题建议</a><br>
+        <a href="#videos">互动反馈</a><br>
+        <a href="#top">回到页面顶部</a>
+      </div>
+      <div>
+        <h4>社区约定</h4>
+        <a href="#faq">成年人实名准入</a><br>
+        <a href="#faq">理性互动规范</a><br>
+        <a href="#faq">隐私保护提示</a><br>
+        <a href="#faq">风险内容提示</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 成人的快手 · 成年用户内容社区</span>
+      <span>内容更新时间：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">标题</h3>
+    <div id="modalBody"></div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close-modal style="padding:.5rem 1.1rem;font-size:.88rem">关闭</button>
+      <button class="btn btn-primary" id="modalOk" style="padding:.5rem 1.1rem;font-size:.88rem">确定</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"成人的快手",
+  "url":"https://www.chengrendekuaishou.example/",
+  "description":"成人的快手面向18岁以上成年用户，提供短视频创作、直播运营与内容社区服务。",
+  "inLanguage":"zh-CN",
+  "audience":{"@type":"Audience","audienceType":"18岁以上成年用户"},
+  "publisher":{
+    "@type":"Organization",
+    "name":"成人的快手",
+    "description":"成年用户短视频创作与直播内容社区"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"成人的快手的用户准入要求是什么？","acceptedAnswer":{"@type":"Answer","text":"成人的快手仅面向18岁及以上成年用户，需完成实名认证后发布内容，敏感话题内容附加专业提示。"}},
+    {"@type":"Question","name":"没有专业设备能做出好内容吗？","acceptedAnswer":{"@type":"Answer","text":"可以。手机即可完成，重点是收音清楚、光线稳定与结构清晰。"}},
+    {"@type":"Question","name":"短视频和直播应该怎样配合？","acceptedAnswer":{"@type":"Answer","text":"短视频讲清一个问题，直播回答延伸提问，两者话题保持一致。"}},
+    {"@type":"Question","name":"理财和健康类内容有哪些注意事项？","acceptedAnswer":{"@type":"Answer","text":"不得承诺收益，不得替代专业医疗建议，需说明风险与个体差异。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var $ = function(s, r){ return (r||document).querySelector(s); };
+  var $$ = function(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
+
+  /* 移动端导航折叠 */
+  var menuBtn = $('#menuBtn'), siteNav = $('#siteNav');
+  menuBtn.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  $$('#siteNav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+        menuBtn.textContent = '菜单 ☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = $('#toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 + 关键词过滤 */
+  var tagButtons = $$('#topicTags .tag');
+  var cards = $$('#topicGrid .card');
+  var kwInput = $('#topicFilter');
+  var countEl = $('#filterCount');
+  var emptyEl = $('#filterEmpty');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = kwInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === 'all') || (card.dataset.tag === activeTag);
+      var kwOk = !kw || (card.dataset.kw || '').toLowerCase().indexOf(kw) > -1 ||
+                 card.textContent.toLowerCase().indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    countEl.textContent = '共 ' + shown + ' 个方向';
+    emptyEl.style.display = shown === 0 ? 'block' : 'none';
+  }
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagButtons.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+  kwInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 顶部搜索：跳转到选题并过滤 */
+  var siteSearch = $('#siteSearch'), searchBtn = $('#searchBtn');
+  function doSearch(){
+    var q = siteSearch.value.trim();
+    if(!q){
+      showToast('请输入要搜索的内容，例如：收纳、跑步、副业');
+      return;
+    }
+    kwInput.value = q;
+    activeTag = 'all';
+    tagButtons.forEach(function(b){ b.classList.toggle('active', b.dataset.tag === 'all'); });
+    applyFilter();
+    document.getElementById('topics').scrollIntoView({behavior:'smooth', block:'start'});
+    showToast('已筛选：' + q);
+  }
+  searchBtn.addEventListener('click', doSearch);
+  siteSearch.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* FAQ 折叠 */
+  $$('#faqList .faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      /* 关闭其它 */
+      $$('#faqList .faq-item').forEach(function(i){
+        if(i !== item){
+          i.classList.remove('open');
+          i.querySelector('.faq-a').style.maxHeight = null;
+          i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        ans.style.maxHeight = null;
+        btn.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = $('#likeBtn'), likeCount = $('#likeCount'), liked = false, baseLikes = 1286;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeCount.textContent = (liked ? baseLikes + 1 : baseLikes).toLocaleString('en-US');
+    showToast(liked ? '已点赞，感谢支持成人的快手' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = $('#saveBtn'), saveState = $('#saveState'), saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.firstChild.nodeValue = saved ? '★ 已收藏本页 ' : '☆ 收藏本页 ';
+    saveState.textContent = saved ? '已收藏' : '未收藏';
+    showToast(saved ? '已加入收藏，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  $('#copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享成人的快手');
+      }).catch(function(){ fallbackCopy(url); });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制，欢迎分享成人的快手'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  $('#shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'成人的快手', text:'面向成年用户的短视频创作与直播社区', url:url})
+        .then(function(){ showToast('已调起分享'); })
+        .catch(function(){ showToast('已生成分享链接，可直接复制使用'); });
+    }else{
+      showToast('已复制分享链接，可粘贴发送给朋友');
+      fallbackCopy(url);
+    }
+  });
+
+  /* 评论 */
+  var commentList = $('#commentList'), commentInput = $('#commentInput'), commentBtn = $('#commentBtn');
+  function addComment(){
+    var v = commentInput.value.trim();
+    if(!v){ showToast('请输入留言内容'); commentInput.focus(); return; }
+    var d = document.createElement('div');
+    d.className = 'comment';
+    var who = document.createElement('span');
+    who.className = 'who';
+    who.textContent = '我';
+    var time = document.createElement('span');
+    time.className = 'time';
+    time.textContent = '刚刚';
+    var p = document.createElement('p');
+    p.textContent = v;
+    d.appendChild(who); d.appendChild(time); d.appendChild(p);
+    commentList.insertBefore(d, commentList.firstChild);
+    commentInput.value = '';
+    showToast('留言已发布，感谢参与成人的快手讨论');
+  }
+  commentBtn.addEventListener('click', addComment);
+  commentInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); addComment(); }
+  });
+
+  /* 弹窗 */
+  var mask = $('#modalMask'), modalTitle = $('#modalTitle'), modalBody = $('#modalBody'), modalOk = $('#modalOk');
+  var modalType = '';
+  var modalContent = {
+    submit: {
+      title: '提交选题建议',
+      html: '<p>写下你的选题方向与目标人群，成人的快手内容团队会在两个工作日内给出结构建议。</p>' +
+            '<div class="field"><label for="mTopic">选题方向</label><input id="mTopic" type="text" placeholder="例如：成年人如何安排周末的独处时间"></div>' +
+            '<div class="field"><label for="mWho">目标人群</label><input id="mWho" type="text" placeholder="例如：30 岁左右的上班族"></div>' +
+            '<div class="field"><label for="mNote">补充说明</label><textarea id="mNote" rows="3" placeholder="希望解决的具体问题、已经尝试过的做法…"></textarea></div>'
+    },
+    tip: {
+      title: '新手检查清单',
+      html: '<p>成人的快手整理的发布前自检项，逐条确认可显著降低返工与风险：</p>' +
+            '<ul class="check-list"><li>开场十秒内说清这条内容能解决什么问题。</li>' +
+            '<li>画面中不出现门牌号、快递单、证件与车辆号牌。</li>' +
+            '<li>涉及数据与案例时说明来源，不夸大结果。</li>' +
+            '<li>结尾给出一句可执行的结论。</li>' +
+            '<li>发布后两小时内回复前十条评论。</li></ul>'
+    },
+    author: {
+      title: '内容团队',
+      html: '<p>成人的快手内容团队由选题编辑、社区运营与合规审核三个角色组成，负责每周话题榜、创作者成长路线与社区规范的更新。</p>' +
+            '<ul class="check-list"><li>选题编辑：收集成年用户的高频问题并拆解为可拍的话题。</li>' +
+            '<li>社区运营：维护评论区秩序，处理举报与反馈。</li>' +
+            '<li>合规审核：对健康、资产、法律类内容附加专业提示。</li></ul>'
+    },
+    report: {
+      title: '反馈问题',
+      html: '<p>如发现内容表述不清、涉及风险提示不足或互动异常，请简要说明，我们会按社区规范核查。</p>' +
+            '<div class="field"><label for="rType">问题类型</label><input id="rType" type="text" placeholder="例如：表述误导 / 隐私风险 / 互动异常"></div>' +
+            '<div class="field"><label for="rDetail">详细描述</label><textarea id="rDetail" rows="3" placeholder="作品标题或所在板块，以及具体问题…"></textarea></div>'
+    }
+  };
+
+  function openModal(type){
+    modalType = type;
+    var c = modalContent[type] || modalContent.submit;
+    modalTitle.textContent = c.title;
+    modalBody.innerHTML = c.html;
+    mask.classList.add('open');
+    var firstInput = modalBody.querySelector('input,textarea');
+    if(firstInput) setTimeout(function(){ firstInput.focus(); }, 60);
+  }
+  function closeModal(){
+    mask.classList.remove('open');
+  }
+  $$('[data-open-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal(btn.dataset.openModal); });
+  });
+  $('#reportBtn').addEventListener('click', function(){ openModal('report'); });
+  $$('[data-close-modal]').forEach(function(b){ b.addEventListener('click', closeModal); });
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  modalOk.addEventListener('click', function(){
+    var msgs = {
+      submit: '选题建议已提交，感谢参与成人的快手',
+      tip: '检查清单已确认，祝创作顺利',
+      author: '已关闭内容团队介绍',
+      report: '反馈已收到，我们会尽快核查'
+    };
+    closeModal();
+    showToast(msgs[modalType] || '操作成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 窗口尺寸变化时同步 FAQ 展开高度 */
+  window.addEventListener('resize', function(){
+    $$('#faqList .faq-item.open .faq-a').forEach(function(a){
+      a.style.maxHeight = a.scrollHeight + 'px';
+    });
+  });
+})();
+</script>
+</body>
+</html>
